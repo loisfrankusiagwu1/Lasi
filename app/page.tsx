@@ -29,12 +29,12 @@ export default function Home() {
         </a>
         <nav className="desktop-nav" aria-label="Main navigation">
           <a href="#how-it-works">How it works</a>
-          <a href="#marketplace">Marketplace</a>
+          <a href="/marketplace">Marketplace</a>
           <a href="#about">About LASI</a>
         </nav>
         <div className="header-actions">
-          <a className="login-link" href="#account">Log in</a>
-          <a className="button button-small button-purple" href="#account">Get started <span>↗</span></a>
+          <a className="login-link" href="/login">Log in</a>
+          <a className="button button-small button-purple" href="/register">Get started <span>↗</span></a>
         </div>
       </header>
 
@@ -49,8 +49,8 @@ export default function Home() {
             and move agriculture forward.
           </p>
           <div className="hero-actions" id="account">
-            <a className="button button-green" href="#farmer">I’m a farmer <span>↗</span></a>
-            <a className="button button-outline" href="#buyer">I’m a buyer <span>↗</span></a>
+            <a className="button button-green" href="/register?role=farmer">I’m a farmer <span>↗</span></a>
+            <a className="button button-outline" href="/register?role=buyer">I’m a buyer <span>↗</span></a>
           </div>
           <div className="hero-note"><span className="note-check">✓</span> Built to connect Nigeria’s agricultural community</div>
         </div>
@@ -124,14 +124,14 @@ export default function Home() {
             <p className="pathway-kicker">FOR FARMERS</p>
             <h3>Bring your farm<br />closer to opportunity.</h3>
             <p>Create a profile, showcase your produce and connect with people looking to buy.</p>
-            <a href="#account">Explore the farmer experience <span>↗</span></a>
+            <a href="/register?role=farmer">Explore the farmer experience <span>↗</span></a>
           </article>
           <article className="pathway-card buyer-card" id="buyer">
             <div className="pathway-icon">↗</div>
             <p className="pathway-kicker">FOR BUYERS</p>
             <h3>Find produce.<br />Build connections.</h3>
             <p>Discover agricultural supply, connect with farmers and manage your sourcing interests.</p>
-            <a href="#account">Explore the buyer experience <span>↗</span></a>
+            <a href="/register?role=buyer">Explore the buyer experience <span>↗</span></a>
           </article>
         </div>
       </section>
@@ -143,7 +143,7 @@ export default function Home() {
           <h2>Let’s move agriculture forward.</h2>
           <p>LASI — Loivora Agricultural Super Intelligence.</p>
         </div>
-        <a className="button button-white" href="#account">Join the ecosystem <span>↗</span></a>
+        <a className="button button-white" href="/register">Join the ecosystem <span>↗</span></a>
       </section>
 
       <footer className="site-footer">
