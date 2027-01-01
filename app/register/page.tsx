@@ -1,12 +1,13 @@
 "use client";
 
-import { useState } from "react";
-import { useSearchParams } from "next/navigation";
+import { useEffect, useState } from "react";
 
 export default function RegisterPage() {
-  const params = useSearchParams();
-  const initialRole = params.get("role") === "buyer" ? "buyer" : "farmer";
-  const [role, setRole] = useState<"farmer" | "buyer">(initialRole);
+  const [role, setRole] = useState<"farmer" | "buyer">("farmer");
+  useEffect(() => {
+    const selectedRole = new URLSearchParams(window.location.search).get("role");
+    if (selectedRole === "buyer") setRole("buyer");
+  }, []);
   const [submitted, setSubmitted] = useState(false);
 
   return (
